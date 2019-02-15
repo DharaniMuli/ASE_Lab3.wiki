@@ -38,7 +38,7 @@ We have followed below steps to successfully complete this lab assignment:
 ### Output: We stored all the details locally
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/9.png)
 ## Login page
-	### Input:  User entered login credentials.
+### Input:  User entered login credentials.
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/10.png)
 ### Output: If she is a valid user then we are navigating to Home page
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/11.png)
@@ -46,7 +46,7 @@ We have followed below steps to successfully complete this lab assignment:
 ### Output: Throws an error
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/12.png)
 ## Home Page
-	### Input: User searches for food item
+### Input: User searches for food item
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/13.png)
 ### Output: Displaying Calories and Weight information of that particular food item. Moreover, text to speech api will speakout the searched item.
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/14.png)
