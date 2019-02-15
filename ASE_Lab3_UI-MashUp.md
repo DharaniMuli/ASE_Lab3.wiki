@@ -19,37 +19,37 @@ We have followed below steps to successfully complete this lab assignment:
 5.	Bootstrap
 6.	Generated keys for Nutritionix and text to speech service integration
 ### Step-2: We have created a new project and 3 components under the project i.e; Register, Login and Home components
-image1
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/1.png)
 ### Step-3:  Along with components we have also created services i.e; Nutritionservice and texttospeechservice
-image2
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/2.png)
 ### Step-4: Using HTML5 element “localStorage” we are fetching data of the form and storing locally 
-image3
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/3.png)
 ### Step-5: Once user try to login we are fetching details from localStorage validating and allowing user to login if the credentials are correct
-image4
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/4.png)
 ### Step-6: Later we integrated with Nutritionix service and fetched the data required. In order to use this service we should register to Nutritionix development version and get the “Appid” and “AppKey”.
-image5
-image6
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/5.png)
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/6.png)
 ### Step-7: We have done the same with text to speech service and made our application speak according to what user entered on the home screen.
-image7
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/7.png)
 # Input/Output: 
 ## Registration Page:
 ### Input: User registers by entering required details
-image 8
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/8.png)
 ### Output: We stored all the details locally
-image 9
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/9.png)
 ## Login page
 	### Input:  User entered login credentials.
-image10
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/10.png)
 ### Output: If she is a valid user then we are navigating to Home page
-image 11
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/11.png)
 ### Input: If non-registered used tries to login then we are throwing an error
 ### Output: Throws an error
-image12
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/12.png)
 ## Home Page
 	### Input: User searches for food item
-image13
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/13.png)
 ### Output: Displaying Calories and Weight information of that particular food item. Moreover, text to speech api will speakout the searched item.
-image14
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab3/master/CodeShots/14.png)
 
 # Issues/Limitations:
 IBM doesn’t provide API keys so we chose different API.
